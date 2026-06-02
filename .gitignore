@@ -1,0 +1,11 @@
+# KiCad auto-save and lock files
+_autosave-*
+#auto_saved_files#
+*.lck
+~*
+
+# KiCad backups
+*-backups/
+
+# KiCad cache
+fp-info-cache
